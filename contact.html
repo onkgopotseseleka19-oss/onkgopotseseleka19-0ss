@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | ONKGOPOTSE SELEKA</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="style.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar">
+      <a href="index.html" class="brand"><span class="brand-dot"></span> ONKGOPOTSE SELEKA</a>
+      <div class="nav-links">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="projects.html" class="nav-link">Projects</a>
+        <a href="contact.html" class="nav-link active">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <span class="badge">Get In Touch</span>
+      <h1>Contact Me</h1>
+      <p class="subtitle">Have a question or want to collaborate? Send a message below.</p>
+
+      <div class="contact-layout">
+        <div class="contact-details">
+          <div class="contact-item">
+            <strong>Phone</strong>
+            <a href="tel:0724973923">072 497 3923</a>
+          </div>
+          <div class="contact-item">
+            <strong>Email</strong>
+            <a href="mailto:onkgopotseleka18@gmail.com">onkgopotseleka18@gmail.com</a>
+          </div>
+          <div class="contact-item">
+            <strong>Location</strong>
+            <span>211 ANSABANTU SUPERMARKET, Rustenburg Rural, Rustenburg</span>
+          </div>
+        </div>
+
+        <form id="contactForm" class="contact-form">
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" placeholder="Your full name" />
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" placeholder="you@example.com" />
+          </div>
+
+          <div class="form-group">
+            <label for="topic">Topic</label>
+            <select id="topic" name="topic">
+              <option value="General question">General question</option>
+              <option value="Feedback">Feedback</option>
+              <option value="Collaboration">Collaboration</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" placeholder="Write at least 10 characters..."></textarea>
+          </div>
+
+          <button type="submit" class="btn-submit">Send Message</button>
+          <p id="formMessage" class="form-reply" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 ONKGOPOTSE SELEKA</p>
+  </footer>
+</body>
+</html>
